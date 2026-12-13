@@ -93,8 +93,9 @@ section{padding:clamp(56px,8vw,96px) 0}
 .ticks li::before{content:"";position:absolute;left:3px;top:.42em;width:13px;height:7px;border-left:3px solid var(--red);border-bottom:3px solid var(--red);transform:rotate(-45deg)}
 @media(max-width:899px){.feature{grid-template-columns:minmax(0,1fr)}.feature:nth-child(even) .shot{order:0}}
 
-/* new in 1.1.0 */
+/* what's new */
 .new{background:var(--band)}
+.new.alt{background:none}
 .kicker{display:inline-block;background:var(--grad);color:#fff;font:700 13px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;padding:8px 14px;border-radius:999px;margin:0 0 16px}
 .new .intro{margin-bottom:clamp(36px,5vw,60px)}
 .new .copy h3{font:400 clamp(30px,3.4vw,38px)/1.05 var(--display);margin:0 0 16px;text-wrap:balance}
@@ -190,13 +191,13 @@ section{padding:clamp(56px,8vw,96px) 0}
   <div class="wrap hero-grid">
     <div>
       <h1>Outlaw TV</h1>
-      <p class="lead">The free IPTV player for Fire TV that looks and works like cable: live channels, a full TV guide, recording, pause and rewind, movies and shows. Sign in with the Xtream Codes login or M3U link from the IPTV service you already have.</p>
+      <p class="lead">The free IPTV player for Fire TV that looks and works like cable: live channels, a full TV guide, Multiview, recording, pause and rewind, movies and shows. Sign in with the Xtream Codes login or M3U link from the IPTV service you already have.</p>
       <div class="cta">
         <a class="btn primary" href="downloads/OutlawTV.apk" data-dl>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Download APK</a>
         <a class="btn" href="#install">Install on Fire TV</a>
       </div>
-      <p class="meta">Version 1.1.0 · Free · Fire OS 6 or newer</p>
+      <p class="meta">Version 1.2.0 · Free · Fire OS 6 or newer</p>
     </div>
     <figure class="tv">
       <div class="screen"><img src="assets/screens/guide.webp" width="1600" height="900" fetchpriority="high" alt="The Outlaw TV guide: a live preview of Outlaw News 24 above a grid of channels and what's on each one this afternoon"></div>
@@ -218,7 +219,7 @@ section{padding:clamp(56px,8vw,96px) 0}
   <div class="wrap free-grid">
     <div>
       <h2 id="free-title">Every feature is free from the first launch</h2>
-      <p>No 7-day trial, no premium version and no subscription. Live TV, the guide, recording, pause and rewind, replay, movies, shows and parental controls all work on day one. You bring the IPTV service; Outlaw TV does the rest.</p>
+      <p>No 7-day trial, no premium version and no subscription. Live TV, the guide, Multiview, recording, pause and rewind, replay, movies, shows, all four looks and parental controls work on day one. You bring the IPTV service; Outlaw TV does the rest.</p>
     </div>
     <dl class="figs">
       <div><dt>$0</dt><dd>for the app and every feature</dd></div>
@@ -230,9 +231,72 @@ section{padding:clamp(56px,8vw,96px) 0}
 
 <section class="new" id="new" aria-labelledby="new-title">
   <div class="wrap">
-    <p class="kicker">New in 1.1.0</p>
-    <h2 id="new-title">Record it. Pause it. Rewind it.</h2>
-    <p class="intro">The biggest Outlaw TV update yet, and it's free like everything else. Install it over 1.0.0 and your playlists, favorites and watch history stay.</p>
+    <p class="kicker">New in 1.2.0</p>
+    <h2 id="new-title">More TV at once, in a look that's yours</h2>
+    <p class="intro">Multiview, a Favorites tab with bookmarks, four looks, picks for you and sounds for everything. It's free like the rest. Install it over 1.1.0 and your playlists, recordings and watch history stay.</p>
+    <article class="feature">
+      <figure class="shot"><img src="assets/screens/multiview.webp" width="1280" height="720" loading="lazy" alt="Multiview: one big live channel and two smaller ones on the same screen, with a tile to add another"></figure>
+      <div class="copy">
+        <h3>Multiview: up to four channels on one screen</h3>
+        <p>Keep the game, the news and a movie on at the same time. You hear the screen with the frame around it; move to another screen and the sound follows.</p>
+        <ul class="ticks">
+          <li>Start it from a channel's options, the TV guide or your Favorites</li>
+          <li>Add a screen, search for a channel, change one or remove it from one menu</li>
+          <li>Make one screen big, or give every screen the same size</li>
+          <li>Full screen takes any of them back to regular TV</li>
+          <li>Each screen is its own stream, so your IPTV plan has to allow that many at once</li>
+        </ul>
+      </div>
+    </article>
+    <article class="feature">
+      <figure class="shot"><img src="assets/screens/look-cable.webp" width="1280" height="720" loading="lazy" alt="The Classic Cable look: a blue main menu with Watch TV, TV Guide and Favorites beside a live picture and what's on now and next"></figure>
+      <div class="copy">
+        <h3>Four looks. Pick the one you like.</h3>
+        <p>Don't like how it looks? Change it in <span class="path">Settings › Look &amp; Sound</span>. The colors, the home screen and the guide change right away.</p>
+        <ul class="ticks">
+          <li><strong>Original:</strong> the Outlaw TV look you know</li>
+          <li><strong>Classic Cable:</strong> a blue main menu and guide, like a real cable box</li>
+          <li><strong>Streaming:</strong> a big featured banner and rows of posters</li>
+          <li><strong>Neon Nights:</strong> pink and cyan glow on deep purple</li>
+          <li>Seven accent colors to mix with any look</li>
+        </ul>
+      </div>
+    </article>
+    <article class="feature">
+      <figure class="shot"><img src="assets/screens/favorites.webp" width="1280" height="720" loading="lazy" alt="The Favorites tab: favorite channels with what's on now, your most-watched channels and bookmarked shows"></figure>
+      <div class="copy">
+        <h3>Favorites and bookmarks, one press away</h3>
+        <p>The new heart tab keeps your favorite channels, the channels you watch most, and the shows and movies you bookmarked in one place.</p>
+        <ul class="ticks">
+          <li>Hold OK on a channel, show or movie to add it or take it off</li>
+          <li>Bookmark a show or movie from its details page</li>
+          <li>Each favorite channel shows what's on right now</li>
+          <li>Multiview favorites puts your favorite channels on one screen</li>
+        </ul>
+      </div>
+    </article>
+    <div class="key-grid">
+      <div class="card">
+        <h3>Picks for you</h3>
+        <p>Home learns what you like: Recommended for You, Because You Watched, and Your Shows, Coming Up for the next time your shows are on. It's all worked out on your Fire TV, and nothing is sent anywhere.</p>
+      </div>
+      <div class="card">
+        <h3>Sounds for everything</h3>
+        <p>Moving around, picking, changing channels, recording and favorites each have a sound, and every look has its own set. Choose Quiet, Medium or Loud, or turn them off, in <span class="path">Settings › Look &amp; Sound</span>.</p>
+      </div>
+      <div class="card">
+        <h3>A guide that matches</h3>
+        <p>The TV guide takes on the look too. In Classic Cable it's a blue grid with the show info on the left and the live picture on the right, like the box you grew up with.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="new alt" id="dvr" aria-labelledby="dvr-title">
+  <div class="wrap">
+    <p class="kicker">Added in 1.1.0</p>
+    <h2 id="dvr-title">Record it. Pause it. Rewind it.</h2>
+    <p class="intro">A DVR in your Fire TV, free like everything else.</p>
     <article class="feature">
       <figure class="shot"><img src="assets/screens/recordings.webp" width="1280" height="720" loading="lazy" alt="The DVR tab: a storage bar, shows set to record and finished recordings with their channel, date and size"></figure>
       <div class="copy">
@@ -345,7 +409,7 @@ section{padding:clamp(56px,8vw,96px) 0}
           <div><dt><span class="k">OK</span></dt><dd>Show or hide the info banner</dd></div>
           <div><dt><span class="k">Play/Pause</span></dt><dd>Pause live TV, then carry on where you stopped</dd></div>
           <div><dt><span class="k">Rewind</span><span class="k">Fast fwd</span></dt><dd>Go back to a moment you missed, or catch up</dd></div>
-          <div><dt><span class="k">Hold OK</span><span class="k">Menu</span></dt><dd>Options: record, audio, subtitles, favorites</dd></div>
+          <div><dt><span class="k">Hold OK</span><span class="k">Menu</span></dt><dd>Options: record, Multiview, audio, subtitles, favorites</dd></div>
           <div><dt><span class="k">0–9</span></dt><dd>Tune by number, on remotes with number keys</dd></div>
         </dl>
       </div>
@@ -365,7 +429,7 @@ section{padding:clamp(56px,8vw,96px) 0}
           <div><dt><span class="k">Left</span></dt><dd>Categories, from the first column</dd></div>
           <div><dt><span class="k">Rewind</span></dt><dd>Earlier shows</dd></div>
           <div><dt><span class="k">Play</span></dt><dd>Back to now</dd></div>
-          <div><dt><span class="k">Hold OK</span></dt><dd>Options for the channel, including Record this show</dd></div>
+          <div><dt><span class="k">Hold OK</span></dt><dd>Options for the channel, including Record this show and Watch in Multiview</dd></div>
         </dl>
       </div>
     </div>
@@ -377,6 +441,10 @@ section{padding:clamp(56px,8vw,96px) 0}
     <h2 id="screens-title">Look around</h2>
     <div class="car" id="car" tabindex="0" aria-label="Screens from Outlaw TV. Use the arrow keys to move.">
       <figure class="slide"><img src="assets/screens/home.webp" width="1280" height="720" loading="lazy" alt="Home screen"><figcaption>Home: the channel you were watching, what's on now and next, and new movies.</figcaption></figure>
+      <figure class="slide"><img src="assets/screens/look-streaming.webp" width="1280" height="720" loading="lazy" alt="Home in the Streaming look"><figcaption>The Streaming look: a featured banner up top, then your channels and picks for you.</figcaption></figure>
+      <figure class="slide"><img src="assets/screens/look-neon.webp" width="1280" height="720" loading="lazy" alt="Home in the Neon Nights look"><figcaption>The Neon Nights look, in pink and cyan.</figcaption></figure>
+      <figure class="slide"><img src="assets/screens/look-cable-guide.webp" width="1280" height="720" loading="lazy" alt="The TV guide in the Classic Cable look"><figcaption>The TV guide in the Classic Cable look.</figcaption></figure>
+      <figure class="slide"><img src="assets/screens/multiview-menu.webp" width="1280" height="720" loading="lazy" alt="The Multiview menu for one screen"><figcaption>Multiview: add, search, change, enlarge, go full screen or remove a screen.</figcaption></figure>
       <figure class="slide"><img src="assets/screens/movie.webp" width="1280" height="720" loading="lazy" alt="Movie details"><figcaption>Movie details with the poster, cast and rating from your provider.</figcaption></figure>
       <figure class="slide"><img src="assets/screens/episodes.webp" width="1280" height="720" loading="lazy" alt="A show's seasons and episodes"><figcaption>Seasons and episodes, with your progress on each one.</figcaption></figure>
       <figure class="slide"><img src="assets/screens/up-next.webp" width="1280" height="720" loading="lazy" alt="Next episode countdown"><figcaption>When an episode ends, the next one starts unless you press Cancel.</figcaption></figure>
@@ -384,6 +452,7 @@ section{padding:clamp(56px,8vw,96px) 0}
       <figure class="slide"><img src="assets/screens/search.webp" width="1280" height="720" loading="lazy" alt="Search results"><figcaption>One search for channels, movies, shows and what's on TV, with the words in any order.</figcaption></figure>
       <figure class="slide"><img src="assets/screens/sign-in.webp" width="1280" height="720" loading="lazy" alt="Welcome screen with sign-in choices"><figcaption>First launch: choose Xtream Codes or an M3U playlist.</figcaption></figure>
       <figure class="slide"><img src="assets/screens/settings.webp" width="1280" height="720" loading="lazy" alt="Settings"><figcaption>Settings for playlists, the guide, the player, pause and rewind, and parental controls.</figcaption></figure>
+      <figure class="slide"><img src="assets/screens/look-settings.webp" width="1280" height="720" loading="lazy" alt="Look and Sound settings"><figcaption>Look &amp; Sound: pick a look, an accent color and how loud the sounds are.</figcaption></figure>
     </div>
     <div class="car-foot">
       <p class="fine">Screens show a demo playlist with made-up channels, shows and art. Outlaw TV doesn't come with any.</p>
@@ -433,16 +502,16 @@ section{padding:clamp(56px,8vw,96px) 0}
     <div class="card dl-card">
       <div class="dl-head">
         <img src="assets/icon-192.png" width="84" height="84" alt="">
-        <div><h2 id="download-title">Outlaw TV 1.1.0</h2><p>For Fire TV and Fire TV Stick with Fire OS 6 or newer.</p></div>
+        <div><h2 id="download-title">Outlaw TV 1.2.0</h2><p>For Fire TV and Fire TV Stick with Fire OS 6 or newer.</p></div>
       </div>
       <a class="btn primary" href="downloads/OutlawTV.apk" data-dl>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Download APK</a>
       <dl class="specs">
-        <div><dt>File</dt><dd>OutlawTV.apk, 6.3 MB</dd></div>
+        <div><dt>File</dt><dd>OutlawTV.apk, 6.9 MB</dd></div>
         <div><dt>Released</dt><dd>December 2026</dd></div>
-        <div><dt>What's new</dt><dd>Recording, pause and rewind live TV, quick playlist switching and a better search</dd></div>
+        <div><dt>What's new</dt><dd>Multiview, a Favorites tab with bookmarks, four looks, picks for you and sounds</dd></div>
         <div><dt>Price</dt><dd>Free, with every feature</dd></div>
-        <div><dt>File SHA&#8209;256</dt><dd><code>c85a1536bf9a3336fe8a43f048f78cbcf9a55c1b604700dce9852a7910358a74</code></dd></div>
+        <div><dt>File SHA&#8209;256</dt><dd><code>7e029b644386f2187a432c8ef28665d28f05e8d625357b239c94ce9626aea3c9</code></dd></div>
         <div><dt>Signing certificate SHA&#8209;256</dt><dd><code>A0:6D:81:33:32:A4:C2:18:29:9D:93:68:DA:85:E9:8C:26:3E:A3:12:18:D3:F5:59:1D:CD:27:77:E8:29:E8:DF</code></dd></div>
       </dl>
     </div>
@@ -471,6 +540,9 @@ section{padding:clamp(56px,8vw,96px) 0}
       <details><summary>How much space do recordings take?</summary><p>About 2 to 4 GB for each hour of HD TV, depending on your provider. Fire TV devices have little storage, so that may be only a few hours. The DVR tab shows the space used and free; delete recordings you've watched to make room. Outlaw TV stops a recording before your Fire TV runs out of space.</p></details>
       <details><summary>My recording stopped when I changed the channel.</summary><p>Many IPTV providers allow only one stream at a time, so watching a different channel can cut the recording off. Until it's done, watch the channel being recorded or something you already recorded. With Pause &amp; rewind live TV on, watching the same channel uses the same connection as the recording.</p></details>
       <details><summary>How far back can I rewind live TV?</summary><p>Up to 30 minutes, counted from when you tuned in to the channel. Change it to 15 or 60 minutes, or turn it off, in <span class="path">Settings › Player › Pause &amp; rewind live TV</span>. If your Fire TV is short on space you may get less. The saved minutes are cleared when you change the channel or leave the app.</p></details>
+      <details><summary>How do I watch more than one channel at once?</summary><p>Use Multiview. While you watch, hold OK or press Menu and choose Multiview; in the TV guide or Live TV, hold OK on a channel and choose Watch in Multiview. Then add up to four screens. Each screen is its own stream, so it only works if your IPTV plan allows that many connections at once; many allow just 1 or 2. Older Fire TV Sticks may play two screens smoothly but struggle with four.</p></details>
+      <details><summary>How do I change the look or turn off the sounds?</summary><p>Open <span class="path">Settings › Look &amp; Sound</span>. Pick Original, Classic Cable, Streaming or Neon Nights, choose an accent color, and set the sounds to Quiet, Medium or Loud, or turn them off.</p></details>
+      <details><summary>Where do my recommendations come from?</summary><p>From what you watch, favorite and bookmark in Outlaw TV on this Fire TV. They're worked out on the device; nothing about what you watch is sent anywhere.</p></details>
       <details><summary>Can I keep adult content off the screen?</summary><p>Yes. <span class="path">Settings › Parental Controls</span> hides adult categories, channels, movies and shows everywhere, including Search, and a 4-digit PIN locks those settings.</p></details>
       <details><summary>Which Fire TV devices does it work on?</summary><p>Any Fire TV with Fire OS 6 or newer. To check yours, open <span class="path">Settings › My Fire TV › About</span>. Fire TV models that run Vega OS instead of Fire OS can't install Android apps, so Outlaw TV doesn't run on them.</p></details>
       <details><summary>How do I update?</summary><p>Download the new version from this page and install it over the old one, the same way as the first time. Your playlists, favorites and watch history stay.</p></details>
