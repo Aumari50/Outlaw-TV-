@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outlaw TV</title>
+<meta name="claude:search" content="Download page for Outlaw TV, a free cable-style IPTV player app for Amazon Fire TV and Fire TV Stick. Visitors see screenshots of the live TV, TV guide, movies and shows screens, learn the remote controls, follow step-by-step Fire Stick install instructions with the Downloader app, read an FAQ and download the APK. Dark app landing page with red and orange accents, like a streaming or cable TV app site.">
+<meta name="description" content="Outlaw TV is a free, cable-style IPTV player for Fire TV: live channels, a full TV guide, movies and shows. No trial, no subscription.">
+<meta name="theme-color" content="#05070c">
+<link rel="icon" type="image/png" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#05070c;--band:#0b1020;--panel:#131a2a;--panel2:#1c2438;--line:#27314a;--ink:#f4f6fb;--dim:#b2bacc;--muted:#959eb4;--red:#ff2d46;--deep:#c41230;--grad:linear-gradient(90deg,#e8263d,#f26a12);--display:"Bebas Neue",Impact,"Arial Narrow",sans-serif;--body:Roboto,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+p{margin:0 0 14px}
+h1,h2{font-family:var(--display);font-weight:400;line-height:1.05;margin:0 0 16px}
+h1,h2{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+h1{font-size:52px}
+h2{font-size:clamp(34px,4.2vw,44px)}
+h3{font:700 19px/1.3 var(--body);margin:0 0 8px}
+code{overflow-wrap:anywhere}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+section{padding:clamp(56px,8vw,96px) 0}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:6px}
+.intro{color:var(--dim);font-size:17px;max-width:40em}
+
+/* header */
+.top{background:rgba(5,7,12,.94);border-bottom:1px solid var(--line)}
+@media(min-width:900px){.top{position:sticky;top:0;z-index:20}}
+.bar{display:flex;align-items:center;gap:8px 16px;min-height:68px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:30px/1 var(--display)}
+.logo img{width:38px;height:38px}
+.w1{color:var(--red)}
+@supports (background-clip:text) or (-webkit-background-clip:text){.w1{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}}
+.w2{color:#05070c;background:#fff;border-radius:5px;padding:3px 5px 0}
+.links{display:flex;gap:4px;margin-left:auto}
+.links a{padding:11px 12px;border-radius:8px;text-decoration:none;color:var(--dim);font-weight:500}
+.links a:hover{color:var(--ink);background:var(--panel)}
+@media(max-width:699px){.bar .btn{margin-left:auto}.links{order:3;width:100%;margin:0 0 6px -12px}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:12px;border:2px solid var(--line);background:var(--panel2);color:var(--ink);font:700 19px/1 var(--body);text-decoration:none;cursor:pointer}
+.btn:hover{background:#26304a}
+.btn.primary{border-color:transparent;background:var(--grad);color:#fff;box-shadow:0 12px 32px -12px rgba(255,45,70,.7)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn:focus-visible{outline:none;border-color:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.25)}
+.btn.small{min-height:44px;padding:0 16px;font-size:16px}
+.btn svg{width:22px;height:22px;flex:none}
+
+/* hero */
+.hero{padding:clamp(36px,6vw,80px) 0 clamp(64px,9vw,112px);background:radial-gradient(70% 90% at 0% 0%,rgba(255,45,70,.26),transparent 62%),radial-gradient(60% 70% at 100% 100%,rgba(59,130,246,.13),transparent 65%),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,72px);align-items:center}
+.lead{font-size:19px;color:var(--dim);max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 18px}
+.meta{color:var(--muted);font-size:15px;margin:0}
+.tv{margin:0;position:relative}
+.screen{border:clamp(6px,1vw,12px) solid #000;border-radius:16px;background:#000;overflow:hidden;box-shadow:0 0 0 1px #2a3350,0 40px 90px -30px rgba(255,45,70,.55),0 24px 60px -20px rgba(0,0,0,.85)}
+.screen img{width:100%;border-radius:3px}
+.stand{width:30%;height:18px;margin:0 auto;background:linear-gradient(#1b2131,#0a0d15);clip-path:polygon(10% 0,90% 0,100% 100%,0 100%)}
+.remote{position:absolute;right:-2%;bottom:-10%;width:clamp(44px,8%,76px);transform:rotate(12deg);filter:drop-shadow(0 18px 22px rgba(0,0,0,.7))}
+@media(max-width:899px){.hero-grid{grid-template-columns:minmax(0,1fr)}.remote{width:44px;right:2%}}
+
+/* free */
+.free{background:var(--deep);color:#fff}
+.free-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.free p{font-size:18px;max-width:32em;margin:0}
+.figs{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:24px;margin:0}
+.figs div{grid-column:1/-1;display:grid;grid-template-columns:max-content minmax(0,1fr);grid-template-columns:subgrid;column-gap:24px;align-items:baseline;border-top:2px solid rgba(255,255,255,.5);padding:14px 0}
+.figs dt{font:clamp(40px,5vw,56px)/1 var(--display)}
+.figs dd{margin:0;font-size:16px;color:#ffe4e7}
+@media(max-width:899px){.free-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* features */
+.feature{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:center;margin:0 0 clamp(64px,9vw,112px)}
+.feature:last-child{margin-bottom:0}
+.feature:nth-child(even) .shot{order:2}
+.shot{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px -30px #000}
+.copy p{color:var(--dim);font-size:17px}
+.ticks{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.ticks li{position:relative;padding-left:30px}
+.ticks li::before{content:"";position:absolute;left:3px;top:.42em;width:13px;height:7px;border-left:3px solid var(--red);border-bottom:3px solid var(--red);transform:rotate(-45deg)}
+@media(max-width:899px){.feature{grid-template-columns:minmax(0,1fr)}.feature:nth-child(even) .shot{order:0}}
+
+/* remote keys */
+.keys{background:var(--band)}
+.key-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+.key-grid dl{margin:0;display:grid;gap:14px}
+.key-grid dl div{display:grid;grid-template-columns:8.4em minmax(0,1fr);gap:12px;align-items:baseline}
+.key-grid dd{margin:0;color:var(--dim)}
+.k{display:inline-block;background:var(--panel2);border:1px solid #36425f;border-radius:6px;padding:1px 8px;margin:0 2px 4px 0;font-weight:700;font-size:14px;white-space:nowrap}
+@media(max-width:999px){.key-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* screens */
+.car{display:grid;grid-auto-flow:column;grid-auto-columns:min(84%,620px);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding:4px 2px 14px;margin-top:28px}
+.slide{scroll-snap-align:start;margin:0}
+.slide img{border-radius:12px;border:1px solid var(--line)}
+.slide figcaption{color:var(--dim);font-size:15px;margin-top:12px}
+.car-foot{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-top:8px}
+.car-foot div{display:flex;gap:10px}
+.fine{color:var(--muted);font-size:14px;margin:0}
+
+/* install */
+.steps{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--grad);color:#fff;font:26px/1 var(--display);margin-bottom:16px}
+.steps p{color:var(--dim);margin:0 0 10px}
+.steps p:last-child{margin-bottom:0}
+.path{color:var(--ink);font-weight:500}
+.addr{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#000;border:1px solid #36425f;border-radius:12px;padding:12px 14px;margin:6px 0 10px}
+.addr code{flex:1 1 200px;font:600 16px/1.45 ui-monospace,Menlo,Consolas,monospace;color:#fff}
+.addr .btn{min-height:44px;font-size:16px;padding:0 16px}
+@media(max-width:999px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* download */
+.download{background:radial-gradient(60% 80% at 100% 0%,rgba(255,122,26,.16),transparent 62%),var(--band)}
+.dl-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:16px;margin-top:8px}
+.dl-card{padding:clamp(24px,4vw,40px)}
+.dl-head{display:flex;gap:18px;align-items:center;margin-bottom:22px}
+.dl-head img{width:84px;height:84px;flex:none}
+.dl-head h2{margin:0 0 4px}
+.dl-head p{margin:0;color:var(--dim)}
+.specs{display:grid;gap:10px;margin:28px 0 0}
+.specs div{display:grid;grid-template-columns:11em minmax(0,1fr);gap:12px;border-top:1px solid var(--line);padding-top:10px}
+.specs dt{color:var(--muted)}
+.specs dd{margin:0}
+.specs code{font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--dim)}
+.side p{color:var(--dim)}
+.side ul{padding-left:20px;margin:0 0 22px;color:var(--dim)}
+.side li{margin-bottom:8px}
+.side a{color:var(--ink);font-weight:500}
+@media(max-width:899px){.dl-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.specs div{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+/* faq */
+.faq-list{max-width:860px;margin-top:20px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;position:relative;padding:18px 44px 18px 0;font-weight:700;font-size:18px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:8px;top:13px;font:400 30px/1 var(--body);color:var(--red)}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{color:var(--dim);margin:0 0 18px;max-width:46em}
+
+/* footer */
+.foot{background:#000;border-top:1px solid var(--line);padding:44px 0 56px;color:var(--muted);font-size:14px}
+.foot .logo{margin-bottom:16px}
+.foot p{max-width:62em}
+.made{color:var(--ink);font-weight:700;font-size:16px}
+
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);width:max-content;max-width:min(92vw,520px);margin:0;padding:14px 18px;background:#151b2b;border:1px solid #3a4560;border-radius:12px;box-shadow:0 20px 50px rgba(0,0,0,.6);z-index:50}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Outlaw TV, back to top">
+      <img src="assets/icon-192.png" alt="" width="38" height="38"><span class="w1">OUTLAW</span><span class="w2">TV</span>
+    </a>
+    <nav class="links scroll" aria-label="Sections">
+      <a href="#features">Features</a><a href="#screens">Screens</a><a href="#install">Install</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn primary small" href="#download">Download</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Outlaw TV</h1>
+      <p class="lead">The free IPTV player for Fire TV that looks and works like cable: live channels, a full TV guide, movies and shows. Sign in with the Xtream Codes login or M3U link from the IPTV service you already have.</p>
+      <div class="cta">
+        <a class="btn primary" href="downloads/OutlawTV.apk" data-dl>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Download APK</a>
+        <a class="btn" href="#install">Install on Fire TV</a>
+      </div>
+      <p class="meta">Version 1.0.0 · Free · Fire OS 6 or newer</p>
+    </div>
+    <figure class="tv">
+      <div class="screen"><img src="assets/screens/guide.webp" width="1600" height="900" fetchpriority="high" alt="The Outlaw TV guide: a live preview of Outlaw News 24 above a grid of channels and what's on each one this afternoon"></div>
+      <div class="stand" aria-hidden="true"></div>
+      <svg class="remote" viewBox="0 0 100 360" aria-hidden="true">
+        <defs><linearGradient id="rb" x1="0" x2="1"><stop offset="0" stop-color="#262e43"/><stop offset=".55" stop-color="#161b29"/><stop offset="1" stop-color="#0c1019"/></linearGradient></defs>
+        <rect x="6" y="4" width="88" height="352" rx="44" fill="url(#rb)" stroke="#343e5b" stroke-width="2"/>
+        <circle cx="50" cy="36" r="6" fill="#3a4560"/>
+        <circle cx="50" cy="102" r="34" fill="#0a0d16" stroke="#3a4560" stroke-width="3"/>
+        <circle cx="50" cy="102" r="15" fill="#283149"/>
+        <g fill="#2a334b"><circle cx="26" cy="166" r="10"/><circle cx="50" cy="166" r="10"/><circle cx="74" cy="166" r="10"/><circle cx="26" cy="200" r="10"/><circle cx="50" cy="200" r="10"/><circle cx="74" cy="200" r="10"/></g>
+        <rect x="30" y="236" width="40" height="20" rx="10" fill="#e8263d"/>
+      </svg>
+    </figure>
+  </div>
+</section>
+
+<section class="free" aria-labelledby="free-title">
+  <div class="wrap free-grid">
+    <div>
+      <h2 id="free-title">Every feature is free from the first launch</h2>
+      <p>No 7-day trial, no premium version and no subscription. Live TV, the guide, replay, movies, shows and parental controls all work on day one. You bring the IPTV service; Outlaw TV does the rest.</p>
+    </div>
+    <dl class="figs">
+      <div><dt>$0</dt><dd>for the app and every feature</dd></div>
+      <div><dt>No sign-up</dt><dd>there's no Outlaw TV account</dd></div>
+      <div><dt>No ads</dt><dd>the app doesn't show any</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="features" id="features" aria-label="Features">
+  <div class="wrap">
+    <article class="feature">
+      <figure class="shot"><img src="assets/screens/live.webp" width="1280" height="720" loading="lazy" alt="Live TV: channel categories on the left, the channel list in the middle and a live preview with what's on now and next"></figure>
+      <div class="copy">
+        <h2>Live TV that feels like cable</h2>
+        <p>Browse channels by category with a live preview, then go full screen. Up and Down change the channel, the same as a cable box.</p>
+        <ul class="ticks">
+          <li>Favorites and recently watched channels</li>
+          <li>What's on now and next, with time left</li>
+          <li>Replay earlier shows on channels where your provider offers it</li>
+          <li>Type a channel number to tune straight to it</li>
+        </ul>
+      </div>
+    </article>
+    <article class="feature">
+      <figure class="shot"><img src="assets/screens/schedule.webp" width="1280" height="720" loading="lazy" alt="A channel's schedule open beside the live picture, with replay tags on earlier shows and the show on now highlighted"></figure>
+      <div class="copy">
+        <h2>A TV guide that keeps itself full</h2>
+        <p>The guide loads in the background while you watch and updates itself before it runs out, so you don't come back to an empty grid. Xtream logins bring their guide automatically; with an M3U link, add your provider's guide (XMLTV) link.</p>
+        <ul class="ticks">
+          <li>Up to 7 days of listings</li>
+          <li>A channel's schedule without leaving full screen</li>
+          <li>Jump to earlier shows and back to now</li>
+          <li>Shift the times if your provider's guide is off</li>
+        </ul>
+      </div>
+    </article>
+    <article class="feature">
+      <figure class="shot"><img src="assets/screens/movies.webp" width="1280" height="720" loading="lazy" alt="Movies: categories on the left and rows of posters for recently added movies"></figure>
+      <div class="copy">
+        <h2>Movies and shows on demand</h2>
+        <p>Your provider's movies and series with posters, details, seasons and episodes. Outlaw TV remembers where you stopped, and the next episode starts on its own.</p>
+        <ul class="ticks">
+          <li>Continue Watching and My List</li>
+          <li>Recently added, plus every category from your provider</li>
+          <li>Next episode in 10 seconds, or press Cancel</li>
+        </ul>
+      </div>
+    </article>
+    <article class="feature">
+      <figure class="shot"><img src="assets/screens/player-live.webp" width="1280" height="720" loading="lazy" alt="Full-screen live TV with the info banner: channel logo, show title, time left and remote shortcuts"></figure>
+      <div class="copy">
+        <h2>A player made for the remote</h2>
+        <p>Everything is a press or two away, and the picture keeps playing while you look through channels or the schedule.</p>
+        <ul class="ticks">
+          <li>Audio tracks, subtitles and picture size (Fit, Stretch or Zoom)</li>
+          <li>Plays AC3, E-AC3, DTS and more in software when the Fire TV can't</li>
+          <li>Reconnects by itself when a live stream drops</li>
+          <li>Pick a fast start or a steadier buffer</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="keys" id="remote" aria-labelledby="keys-title">
+  <div class="wrap">
+    <h2 id="keys-title">The remote does what you expect</h2>
+    <p class="intro">Outlaw TV is built for the Fire TV remote. These are the presses you'll use most.</p>
+    <div class="key-grid">
+      <div class="card">
+        <h3>Watching live TV</h3>
+        <dl>
+          <div><dt><span class="k">Up</span><span class="k">Down</span></dt><dd>Change channel</dd></div>
+          <div><dt><span class="k">Left</span></dt><dd>Channel list</dd></div>
+          <div><dt><span class="k">Right</span></dt><dd>This channel's schedule</dd></div>
+          <div><dt><span class="k">OK</span></dt><dd>Show or hide the info banner</dd></div>
+          <div><dt><span class="k">Hold OK</span><span class="k">Menu</span></dt><dd>Options: audio, subtitles, favorites</dd></div>
+          <div><dt><span class="k">0–9</span></dt><dd>Tune by number, on remotes with number keys</dd></div>
+        </dl>
+      </div>
+      <div class="card">
+        <h3>Watching a movie or show</h3>
+        <dl>
+          <div><dt><span class="k">Left</span><span class="k">Right</span></dt><dd>Skip back or ahead 10 seconds</dd></div>
+          <div><dt><span class="k">OK</span></dt><dd>Pause or play</dd></div>
+          <div><dt><span class="k">Down</span></dt><dd>Options: start over, next episode, audio, subtitles</dd></div>
+          <div><dt><span class="k">Back</span></dt><dd>Hide the controls, then leave</dd></div>
+        </dl>
+      </div>
+      <div class="card">
+        <h3>In the TV guide</h3>
+        <dl>
+          <div><dt><span class="k">OK</span></dt><dd>Watch the channel, or see a show's details</dd></div>
+          <div><dt><span class="k">Left</span></dt><dd>Categories, from the first column</dd></div>
+          <div><dt><span class="k">Rewind</span></dt><dd>Earlier shows</dd></div>
+          <div><dt><span class="k">Play</span></dt><dd>Back to now</dd></div>
+          <div><dt><span class="k">Hold OK</span></dt><dd>Options for the channel</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screens" id="screens" aria-labelledby="screens-title">
+  <div class="wrap">
+    <h2 id="screens-title">Look around</h2>
+    <div class="car" id="car" tabindex="0" aria-label="Screens from Outlaw TV. Use the arrow keys to move.">
+      <figure class="slide"><img src="assets/screens/home.webp" width="1280" height="720" loading="lazy" alt="Home screen"><figcaption>Home: the channel you were watching, what's on now and next, and new movies.</figcaption></figure>
+      <figure class="slide"><img src="assets/screens/movie.webp" width="1280" height="720" loading="lazy" alt="Movie details"><figcaption>Movie details with the poster, cast and rating from your provider.</figcaption></figure>
+      <figure class="slide"><img src="assets/screens/episodes.webp" width="1280" height="720" loading="lazy" alt="A show's seasons and episodes"><figcaption>Seasons and episodes, with your progress on each one.</figcaption></figure>
+      <figure class="slide"><img src="assets/screens/up-next.webp" width="1280" height="720" loading="lazy" alt="Next episode countdown"><figcaption>When an episode ends, the next one starts unless you press Cancel.</figcaption></figure>
+      <figure class="slide"><img src="assets/screens/movie-player.webp" width="1280" height="720" loading="lazy" alt="Movie player controls"><figcaption>The movie player: time left, skip and pause.</figcaption></figure>
+      <figure class="slide"><img src="assets/screens/search.webp" width="1280" height="720" loading="lazy" alt="Search results"><figcaption>One search for channels, movies and shows.</figcaption></figure>
+      <figure class="slide"><img src="assets/screens/sign-in.webp" width="1280" height="720" loading="lazy" alt="Welcome screen with sign-in choices"><figcaption>First launch: choose Xtream Codes or an M3U playlist.</figcaption></figure>
+      <figure class="slide"><img src="assets/screens/settings.webp" width="1280" height="720" loading="lazy" alt="Settings"><figcaption>Settings for playlists, the guide, the player and parental controls.</figcaption></figure>
+    </div>
+    <div class="car-foot">
+      <p class="fine">Screens show a demo playlist with made-up channels, shows and art. Outlaw TV doesn't come with any.</p>
+      <div><button class="btn small" id="prev" type="button">Previous</button><button class="btn small" id="next" type="button">Next</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="install" id="install" aria-labelledby="install-title">
+  <div class="wrap">
+    <h2 id="install-title">Install on your Fire TV</h2>
+    <p class="intro">Outlaw TV isn't in the Amazon Appstore, so you install it with the free Downloader app. It takes about five minutes, once.</p>
+    <ol class="steps">
+      <li>
+        <h3>Get Downloader</h3>
+        <p>On the Fire TV home screen, go to <span class="path">Find › Search</span>, type <span class="path">Downloader</span> and install the free Downloader app by AFTVnews.</p>
+      </li>
+      <li>
+        <h3>Let Downloader install apps</h3>
+        <p>Open <span class="path">Settings › My Fire TV › Developer options › Install unknown apps</span> and turn Downloader on. Older Fire TVs call this <span class="path">Apps from Unknown Sources</span>.</p>
+        <p>No Developer options? Open <span class="path">Settings › My Fire TV › About</span> and press OK on your device's name 7 times, then go back.</p>
+      </li>
+      <li>
+        <h3>Download Outlaw TV</h3>
+        <p>Open Downloader (choose Allow if it asks for access to files), select the address box, type this link and select Go:</p>
+        <div class="addr"><code id="addr">this website's address, then /downloads/OutlawTV.apk</code><button class="btn" id="copy" type="button" hidden>Copy</button></div>
+        <p>You can also type just this website's address and select Download APK on the page.</p>
+      </li>
+      <li>
+        <h3>Install it</h3>
+        <p>When the download finishes, select Install, then Done. Downloader then offers to delete the file: choose Delete to save space. The app stays installed.</p>
+      </li>
+      <li>
+        <h3>Open Outlaw TV</h3>
+        <p>Press and hold Home, choose Apps, and open Outlaw TV. To keep it at the front, press Menu on it and choose Move.</p>
+      </li>
+      <li>
+        <h3>Sign in</h3>
+        <p>Choose Xtream Codes or M3U Playlist and enter the details from your IPTV provider. Channels, movies and shows load first, and the guide fills in right after.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="download" id="download" aria-labelledby="download-title">
+  <div class="wrap dl-grid">
+    <div class="card dl-card">
+      <div class="dl-head">
+        <img src="assets/icon-192.png" width="84" height="84" alt="">
+        <div><h2 id="download-title">Outlaw TV 1.0.0</h2><p>For Fire TV and Fire TV Stick with Fire OS 6 or newer.</p></div>
+      </div>
+      <a class="btn primary" href="downloads/OutlawTV.apk" data-dl>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Download APK</a>
+      <dl class="specs">
+        <div><dt>File</dt><dd>OutlawTV.apk, 6.3 MB</dd></div>
+        <div><dt>Released</dt><dd>December 2026</dd></div>
+        <div><dt>Price</dt><dd>Free, with every feature</dd></div>
+        <div><dt>File SHA&#8209;256</dt><dd><code>ce3abdfa236ae3d53b9c2a8489158fc5a222f19297b20bc5b8788cd8203ffcd6</code></dd></div>
+        <div><dt>Signing certificate SHA&#8209;256</dt><dd><code>A0:6D:81:33:32:A4:C2:18:29:9D:93:68:DA:85:E9:8C:26:3E:A3:12:18:D3:F5:59:1D:CD:27:77:E8:29:E8:DF</code></dd></div>
+      </dl>
+    </div>
+    <div class="card side">
+      <h3>Your login stays yours</h3>
+      <p>Your provider details are saved only on your Fire TV and aren't backed up anywhere. Outlaw TV has no accounts and no tracking.</p>
+      <h3>Open-source parts</h3>
+      <p>Outlaw TV plays extra audio formats with FFmpeg, which is licensed under the GNU LGPL 2.1. Its source code and the kit that builds Outlaw TV's copy are here. Every license is listed in the app under <span class="path">Settings › About › Open-source licenses</span>.</p>
+      <ul>
+        <li><a href="downloads/ffmpeg-6.0-source.tar.gz" data-dl>FFmpeg 6.0 source code</a>, 14.8 MB</li>
+        <li><a href="downloads/OutlawTV-ffmpeg-build-kit.zip" data-dl>FFmpeg build kit for Outlaw TV</a>, 12 KB</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <h2 id="faq-title">Questions</h2>
+    <div class="faq-list">
+      <details><summary>Does Outlaw TV come with channels?</summary><p>No. Outlaw TV is a player, like a cable box without the cable. You sign in with an IPTV service you already have, and Outlaw TV shows its channels, guide, movies and shows.</p></details>
+      <details><summary>Where do I find my Xtream Codes login or M3U link?</summary><p>Your IPTV provider gives you these, usually in the welcome email or on your account page. An Xtream Codes login is a server address, a username and a password. An M3U link is one long address that starts with http:// or https://. If you only have the long link, paste it into the Server box on the Xtream Codes screen and Outlaw TV fills in the rest.</p></details>
+      <details><summary>The TV guide is empty. What do I do?</summary><p>With an Xtream Codes login the guide loads by itself a moment after you sign in. With an M3U link, add your provider's guide link (XMLTV) in <span class="path">Settings › TV Guide</span>. If shows appear at the wrong time, use Guide time shift on the same screen.</p></details>
+      <details><summary>A channel won't play or keeps stopping.</summary><p>Hold OK and choose Reload stream. If that doesn't help, open <span class="path">Settings › Player</span> and try the HLS live stream format or the Stable buffer. If the channel still won't play, it may be down at your provider.</p></details>
+      <details><summary>Can I add more than one playlist?</summary><p>Yes. Open <span class="path">Settings › Playlists › Add a playlist</span>, then switch between them whenever you like.</p></details>
+      <details><summary>Can I keep adult content off the screen?</summary><p>Yes. <span class="path">Settings › Parental Controls</span> hides adult categories, channels, movies and shows everywhere, including Search, and a 4-digit PIN locks those settings.</p></details>
+      <details><summary>Which Fire TV devices does it work on?</summary><p>Any Fire TV with Fire OS 6 or newer. To check yours, open <span class="path">Settings › My Fire TV › About</span>. Fire TV models that run Vega OS instead of Fire OS can't install Android apps, so Outlaw TV doesn't run on them.</p></details>
+      <details><summary>How do I update?</summary><p>Download the new version from this page and install it over the old one, the same way as the first time. Your playlists, favorites and watch history stay.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Outlaw TV, back to top"><img src="assets/icon-192.png" alt="" width="38" height="38"><span class="w1">OUTLAW</span><span class="w2">TV</span></a>
+    <p class="made">Made by Aumari Outlaw</p>
+    <p>Outlaw TV is a media player. It doesn't include, sell or host any channels, movies or shows; use it only with content you have the right to watch. Outlaw TV isn't made by or affiliated with Amazon or any TV provider. Amazon, Fire TV and Fire TV Stick are trademarks of Amazon.com, Inc. or its affiliates.</p>
+  </div>
+</footer>
+
+<p class="toast" id="note" role="status" hidden>The download isn't available on this copy of the page.</p>
+
+<script>
+{
+  const apk = new URL('downloads/OutlawTV.apk', location.href);
+  const note = document.getElementById('note');
+  const addr = document.getElementById('addr');
+  const copy = document.getElementById('copy');
+  let state = 'checking';
+  let timer = 0;
+
+  // Downloads work once the page is online next to its downloads folder.
+  fetch(apk, { method: 'HEAD', cache: 'no-store' }).then(r => {
+    const type = r.headers.get('content-type') || '';
+    if ((r.ok && !type.includes('html')) || r.status === 405) {
+      state = 'live';
+      const parts = apk.href.replace(/^https?:\/\//, '').split('/');
+      addr.textContent = '';
+      parts.forEach((part, i) => {
+        const last = i === parts.length - 1;
+        addr.append(last ? part : part + '/');
+        if (!last) addr.append(document.createElement('wbr'));
+      });
+      copy.hidden = false;
+    } else state = 'missing';
+  }).catch(() => { state = 'missing'; });
+
+  document.addEventListener('click', e => {
+    const link = e.target.closest('[data-dl]');
+    if (!link || state !== 'missing') return;
+    e.preventDefault();
+    note.hidden = false;
+    clearTimeout(timer);
+    timer = setTimeout(() => { note.hidden = true; }, 6000);
+  });
+
+  copy.addEventListener('click', () => {
+    navigator.clipboard.writeText(apk.href).then(() => {
+      copy.textContent = 'Copied';
+      setTimeout(() => { copy.textContent = 'Copy'; }, 1600);
+    }, () => {});
+  });
+
+  const car = document.getElementById('car');
+  const move = dir => {
+    const slide = car.querySelector('.slide');
+    const smooth = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+    car.scrollBy({ left: dir * (slide.offsetWidth + 18), behavior: smooth ? 'smooth' : 'auto' });
+  };
+  document.getElementById('prev').addEventListener('click', () => move(-1));
+  document.getElementById('next').addEventListener('click', () => move(1));
+  car.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      e.preventDefault();
+      move(e.key === 'ArrowLeft' ? -1 : 1);
+    }
+  });
+}
+</script>
+</body>
+</html>
