@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Outlaw TV</title>
 <meta name="claude:search" content="Download page for Outlaw TV, a free cable-style IPTV player app for Amazon Fire TV and Fire TV Stick. Visitors see screenshots of the live TV, TV guide, movies and shows screens, learn the remote controls, follow step-by-step Fire Stick install instructions with the Downloader app, read an FAQ and download the APK. Dark app landing page with red and orange accents, like a streaming or cable TV app site.">
-<meta name="description" content="Outlaw TV is a free, cable-style IPTV player for Fire TV: live channels, a full TV guide, movies and shows. No trial, no subscription.">
+<meta name="description" content="Outlaw TV is a free, cable-style IPTV player for Fire TV: live channels, a full TV guide, recording, pause and rewind, movies and shows. No trial, no subscription.">
 <meta name="theme-color" content="#05070c">
 <link rel="icon" type="image/png" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/icon-192.png">
@@ -93,6 +93,14 @@ section{padding:clamp(56px,8vw,96px) 0}
 .ticks li::before{content:"";position:absolute;left:3px;top:.42em;width:13px;height:7px;border-left:3px solid var(--red);border-bottom:3px solid var(--red);transform:rotate(-45deg)}
 @media(max-width:899px){.feature{grid-template-columns:minmax(0,1fr)}.feature:nth-child(even) .shot{order:0}}
 
+/* new in 1.1.0 */
+.new{background:var(--band)}
+.kicker{display:inline-block;background:var(--grad);color:#fff;font:700 13px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;padding:8px 14px;border-radius:999px;margin:0 0 16px}
+.new .intro{margin-bottom:clamp(36px,5vw,60px)}
+.new .copy h3{font:400 clamp(30px,3.4vw,38px)/1.05 var(--display);margin:0 0 16px;text-wrap:balance}
+.new .key-grid{margin-top:0}
+.new .card p{color:var(--dim);margin:0}
+
 /* remote keys */
 .keys{background:var(--band)}
 .key-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
@@ -171,7 +179,7 @@ section{padding:clamp(56px,8vw,96px) 0}
       <img src="assets/icon-192.png" alt="" width="38" height="38"><span class="w1">OUTLAW</span><span class="w2">TV</span>
     </a>
     <nav class="links scroll" aria-label="Sections">
-      <a href="#features">Features</a><a href="#screens">Screens</a><a href="#install">Install</a><a href="#faq">FAQ</a>
+      <a href="#new">New</a><a href="#features">Features</a><a href="#screens">Screens</a><a href="#install">Install</a><a href="#faq">FAQ</a>
     </nav>
     <a class="btn primary small" href="#download">Download</a>
   </div>
@@ -182,13 +190,13 @@ section{padding:clamp(56px,8vw,96px) 0}
   <div class="wrap hero-grid">
     <div>
       <h1>Outlaw TV</h1>
-      <p class="lead">The free IPTV player for Fire TV that looks and works like cable: live channels, a full TV guide, movies and shows. Sign in with the Xtream Codes login or M3U link from the IPTV service you already have.</p>
+      <p class="lead">The free IPTV player for Fire TV that looks and works like cable: live channels, a full TV guide, recording, pause and rewind, movies and shows. Sign in with the Xtream Codes login or M3U link from the IPTV service you already have.</p>
       <div class="cta">
         <a class="btn primary" href="downloads/OutlawTV.apk" data-dl>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Download APK</a>
         <a class="btn" href="#install">Install on Fire TV</a>
       </div>
-      <p class="meta">Version 1.0.0 · Free · Fire OS 6 or newer</p>
+      <p class="meta">Version 1.1.0 · Free · Fire OS 6 or newer</p>
     </div>
     <figure class="tv">
       <div class="screen"><img src="assets/screens/guide.webp" width="1600" height="900" fetchpriority="high" alt="The Outlaw TV guide: a live preview of Outlaw News 24 above a grid of channels and what's on each one this afternoon"></div>
@@ -210,13 +218,60 @@ section{padding:clamp(56px,8vw,96px) 0}
   <div class="wrap free-grid">
     <div>
       <h2 id="free-title">Every feature is free from the first launch</h2>
-      <p>No 7-day trial, no premium version and no subscription. Live TV, the guide, replay, movies, shows and parental controls all work on day one. You bring the IPTV service; Outlaw TV does the rest.</p>
+      <p>No 7-day trial, no premium version and no subscription. Live TV, the guide, recording, pause and rewind, replay, movies, shows and parental controls all work on day one. You bring the IPTV service; Outlaw TV does the rest.</p>
     </div>
     <dl class="figs">
       <div><dt>$0</dt><dd>for the app and every feature</dd></div>
       <div><dt>No sign-up</dt><dd>there's no Outlaw TV account</dd></div>
       <div><dt>No ads</dt><dd>the app doesn't show any</dd></div>
     </dl>
+  </div>
+</section>
+
+<section class="new" id="new" aria-labelledby="new-title">
+  <div class="wrap">
+    <p class="kicker">New in 1.1.0</p>
+    <h2 id="new-title">Record it. Pause it. Rewind it.</h2>
+    <p class="intro">The biggest Outlaw TV update yet, and it's free like everything else. Install it over 1.0.0 and your playlists, favorites and watch history stay.</p>
+    <article class="feature">
+      <figure class="shot"><img src="assets/screens/recordings.webp" width="1280" height="720" loading="lazy" alt="The DVR tab: a storage bar, shows set to record and finished recordings with their channel, date and size"></figure>
+      <div class="copy">
+        <h3>Record shows so you never miss an episode</h3>
+        <p>Pick a show in the TV guide, in Search or while you watch, and Outlaw TV records it to your Fire TV. Everything you record waits for you in the new DVR tab.</p>
+        <ul class="ticks">
+          <li>Record what's on now, or set up a show that starts later</li>
+          <li>Recordings start on time and keep going while you use other apps</li>
+          <li>A red dot in the guide marks every show set to record</li>
+          <li>Watch, stop or delete recordings in the DVR tab</li>
+        </ul>
+      </div>
+    </article>
+    <article class="feature">
+      <figure class="shot"><img src="assets/screens/record-warning.webp" width="1280" height="720" loading="lazy" alt="A warning before recording: an hour of HD TV needs about 2 to 4 GB, with the free space on the Fire TV and buttons to record or cancel"></figure>
+      <div class="copy">
+        <h3>A storage warning before you record</h3>
+        <p>Recording takes space: about 2 to 4 GB for an hour of HD TV. Before a recording starts, Outlaw TV tells you how much room it needs and how much your Fire TV has free.</p>
+        <ul class="ticks">
+          <li>The DVR tab shows the space used, the space free and about how many more hours fit</li>
+          <li>A recording stops safely before your Fire TV runs out of space</li>
+          <li>Turned the warning off? It comes back when space runs low</li>
+        </ul>
+      </div>
+    </article>
+    <div class="key-grid">
+      <div class="card">
+        <h3>Pause and rewind live TV</h3>
+        <p>Press Play/Pause to pause live TV and carry on where you stopped. Rewind goes back to a moment you missed, Fast forward catches up, and Go to live jumps to now. On channels with replay, Start this show over plays the show from its beginning.</p>
+      </div>
+      <div class="card">
+        <h3>Switch playlists in one press</h3>
+        <p>Add as many playlists as you like. The playlist button at the top of the screen shows which one is on and switches to another in a press or two.</p>
+      </div>
+      <div class="card">
+        <h3>Search that finds what's on</h3>
+        <p>Type part of a name, with the words in any order, and Search finds channels, movies, series and shows on TV now or later. Pick a show to watch it, record it or find it in the guide. Your recent searches are one press away.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -288,7 +343,9 @@ section{padding:clamp(56px,8vw,96px) 0}
           <div><dt><span class="k">Left</span></dt><dd>Channel list</dd></div>
           <div><dt><span class="k">Right</span></dt><dd>This channel's schedule</dd></div>
           <div><dt><span class="k">OK</span></dt><dd>Show or hide the info banner</dd></div>
-          <div><dt><span class="k">Hold OK</span><span class="k">Menu</span></dt><dd>Options: audio, subtitles, favorites</dd></div>
+          <div><dt><span class="k">Play/Pause</span></dt><dd>Pause live TV, then carry on where you stopped</dd></div>
+          <div><dt><span class="k">Rewind</span><span class="k">Fast fwd</span></dt><dd>Go back to a moment you missed, or catch up</dd></div>
+          <div><dt><span class="k">Hold OK</span><span class="k">Menu</span></dt><dd>Options: record, audio, subtitles, favorites</dd></div>
           <div><dt><span class="k">0–9</span></dt><dd>Tune by number, on remotes with number keys</dd></div>
         </dl>
       </div>
@@ -308,7 +365,7 @@ section{padding:clamp(56px,8vw,96px) 0}
           <div><dt><span class="k">Left</span></dt><dd>Categories, from the first column</dd></div>
           <div><dt><span class="k">Rewind</span></dt><dd>Earlier shows</dd></div>
           <div><dt><span class="k">Play</span></dt><dd>Back to now</dd></div>
-          <div><dt><span class="k">Hold OK</span></dt><dd>Options for the channel</dd></div>
+          <div><dt><span class="k">Hold OK</span></dt><dd>Options for the channel, including Record this show</dd></div>
         </dl>
       </div>
     </div>
@@ -324,9 +381,9 @@ section{padding:clamp(56px,8vw,96px) 0}
       <figure class="slide"><img src="assets/screens/episodes.webp" width="1280" height="720" loading="lazy" alt="A show's seasons and episodes"><figcaption>Seasons and episodes, with your progress on each one.</figcaption></figure>
       <figure class="slide"><img src="assets/screens/up-next.webp" width="1280" height="720" loading="lazy" alt="Next episode countdown"><figcaption>When an episode ends, the next one starts unless you press Cancel.</figcaption></figure>
       <figure class="slide"><img src="assets/screens/movie-player.webp" width="1280" height="720" loading="lazy" alt="Movie player controls"><figcaption>The movie player: time left, skip and pause.</figcaption></figure>
-      <figure class="slide"><img src="assets/screens/search.webp" width="1280" height="720" loading="lazy" alt="Search results"><figcaption>One search for channels, movies and shows.</figcaption></figure>
+      <figure class="slide"><img src="assets/screens/search.webp" width="1280" height="720" loading="lazy" alt="Search results"><figcaption>One search for channels, movies, shows and what's on TV, with the words in any order.</figcaption></figure>
       <figure class="slide"><img src="assets/screens/sign-in.webp" width="1280" height="720" loading="lazy" alt="Welcome screen with sign-in choices"><figcaption>First launch: choose Xtream Codes or an M3U playlist.</figcaption></figure>
-      <figure class="slide"><img src="assets/screens/settings.webp" width="1280" height="720" loading="lazy" alt="Settings"><figcaption>Settings for playlists, the guide, the player and parental controls.</figcaption></figure>
+      <figure class="slide"><img src="assets/screens/settings.webp" width="1280" height="720" loading="lazy" alt="Settings"><figcaption>Settings for playlists, the guide, the player, pause and rewind, and parental controls.</figcaption></figure>
     </div>
     <div class="car-foot">
       <p class="fine">Screens show a demo playlist with made-up channels, shows and art. Outlaw TV doesn't come with any.</p>
@@ -376,15 +433,16 @@ section{padding:clamp(56px,8vw,96px) 0}
     <div class="card dl-card">
       <div class="dl-head">
         <img src="assets/icon-192.png" width="84" height="84" alt="">
-        <div><h2 id="download-title">Outlaw TV 1.0.0</h2><p>For Fire TV and Fire TV Stick with Fire OS 6 or newer.</p></div>
+        <div><h2 id="download-title">Outlaw TV 1.1.0</h2><p>For Fire TV and Fire TV Stick with Fire OS 6 or newer.</p></div>
       </div>
       <a class="btn primary" href="downloads/OutlawTV.apk" data-dl>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Download APK</a>
       <dl class="specs">
         <div><dt>File</dt><dd>OutlawTV.apk, 6.3 MB</dd></div>
         <div><dt>Released</dt><dd>December 2026</dd></div>
+        <div><dt>What's new</dt><dd>Recording, pause and rewind live TV, quick playlist switching and a better search</dd></div>
         <div><dt>Price</dt><dd>Free, with every feature</dd></div>
-        <div><dt>File SHA&#8209;256</dt><dd><code>ce3abdfa236ae3d53b9c2a8489158fc5a222f19297b20bc5b8788cd8203ffcd6</code></dd></div>
+        <div><dt>File SHA&#8209;256</dt><dd><code>c85a1536bf9a3336fe8a43f048f78cbcf9a55c1b604700dce9852a7910358a74</code></dd></div>
         <div><dt>Signing certificate SHA&#8209;256</dt><dd><code>A0:6D:81:33:32:A4:C2:18:29:9D:93:68:DA:85:E9:8C:26:3E:A3:12:18:D3:F5:59:1D:CD:27:77:E8:29:E8:DF</code></dd></div>
       </dl>
     </div>
@@ -409,7 +467,10 @@ section{padding:clamp(56px,8vw,96px) 0}
       <details><summary>Where do I find my Xtream Codes login or M3U link?</summary><p>Your IPTV provider gives you these, usually in the welcome email or on your account page. An Xtream Codes login is a server address, a username and a password. An M3U link is one long address that starts with http:// or https://. If you only have the long link, paste it into the Server box on the Xtream Codes screen and Outlaw TV fills in the rest.</p></details>
       <details><summary>The TV guide is empty. What do I do?</summary><p>With an Xtream Codes login the guide loads by itself a moment after you sign in. With an M3U link, add your provider's guide link (XMLTV) in <span class="path">Settings › TV Guide</span>. If shows appear at the wrong time, use Guide time shift on the same screen.</p></details>
       <details><summary>A channel won't play or keeps stopping.</summary><p>Hold OK and choose Reload stream. If that doesn't help, open <span class="path">Settings › Player</span> and try the HLS live stream format or the Stable buffer. If the channel still won't play, it may be down at your provider.</p></details>
-      <details><summary>Can I add more than one playlist?</summary><p>Yes. Open <span class="path">Settings › Playlists › Add a playlist</span>, then switch between them whenever you like.</p></details>
+      <details><summary>Can I add more than one playlist?</summary><p>Yes. Open <span class="path">Settings › Playlists › Add a playlist</span>, or press the playlist button at the top of the screen. The same button switches between your playlists.</p></details>
+      <details><summary>How much space do recordings take?</summary><p>About 2 to 4 GB for each hour of HD TV, depending on your provider. Fire TV devices have little storage, so that may be only a few hours. The DVR tab shows the space used and free; delete recordings you've watched to make room. Outlaw TV stops a recording before your Fire TV runs out of space.</p></details>
+      <details><summary>My recording stopped when I changed the channel.</summary><p>Many IPTV providers allow only one stream at a time, so watching a different channel can cut the recording off. Until it's done, watch the channel being recorded or something you already recorded. With Pause &amp; rewind live TV on, watching the same channel uses the same connection as the recording.</p></details>
+      <details><summary>How far back can I rewind live TV?</summary><p>Up to 30 minutes, counted from when you tuned in to the channel. Change it to 15 or 60 minutes, or turn it off, in <span class="path">Settings › Player › Pause &amp; rewind live TV</span>. If your Fire TV is short on space you may get less. The saved minutes are cleared when you change the channel or leave the app.</p></details>
       <details><summary>Can I keep adult content off the screen?</summary><p>Yes. <span class="path">Settings › Parental Controls</span> hides adult categories, channels, movies and shows everywhere, including Search, and a 4-digit PIN locks those settings.</p></details>
       <details><summary>Which Fire TV devices does it work on?</summary><p>Any Fire TV with Fire OS 6 or newer. To check yours, open <span class="path">Settings › My Fire TV › About</span>. Fire TV models that run Vega OS instead of Fire OS can't install Android apps, so Outlaw TV doesn't run on them.</p></details>
       <details><summary>How do I update?</summary><p>Download the new version from this page and install it over the old one, the same way as the first time. Your playlists, favorites and watch history stay.</p></details>

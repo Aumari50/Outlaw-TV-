@@ -32,7 +32,7 @@ Releasing an update
 1. Build the new APK with the same signing key (see the project README).
 2. Replace downloads/OutlawTV.apk with it. Keep the file name, so links don't change.
 3. In index.html, update the version, size, release month and the file's SHA-256
-   (search for "1.0.0", "MB", "December 2026" and "SHA-256").
+   (search for "1.1.0", "MB", "December 2026" and "SHA-256").
 4. If FFmpeg was rebuilt, replace the two FFmpeg files in downloads/ too.
 
 Keep the FFmpeg files next to the APK: the LGPL licence asks for FFmpeg's source
