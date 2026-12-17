@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Outlaw TV</title>
-<meta name="claude:search" content="Download page for Outlaw TV, a free cable-style IPTV player app for Amazon Fire TV and Fire TV Stick. Visitors see screenshots of the live TV, TV guide, movies and shows screens, learn the remote controls, follow step-by-step Fire Stick install instructions with the Downloader app, read an FAQ and download the APK. Dark app landing page with red and orange accents, like a streaming or cable TV app site.">
-<meta name="description" content="Outlaw TV is a free, cable-style IPTV player for Fire TV: live channels, a full TV guide, recording, pause and rewind, movies and shows. No trial, no subscription.">
+<meta name="claude:search" content="Download page for Outlaw TV, a free cable-style IPTV player app for Amazon Fire TV and Fire TV Stick. Visitors read what's new in version 1.3.0 (channels that no longer freeze, profiles with an optional PIN, a search that forgives typos and a better TV guide), see screenshots of the live TV, TV guide, movies and shows screens, learn the remote controls, follow step-by-step Fire Stick install instructions with the Downloader app, read an FAQ and download the APK. Dark app landing page with red and orange accents, like a streaming or cable TV app site.">
+<meta name="description" content="Outlaw TV is a free, cable-style IPTV player for Fire TV: live channels, a full TV guide, profiles, recording, pause and rewind, movies and shows. No trial, no subscription.">
 <meta name="theme-color" content="#05070c">
 <link rel="icon" type="image/png" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/icon-192.png">
@@ -101,6 +101,11 @@ section{padding:clamp(56px,8vw,96px) 0}
 .new .copy h3{font:400 clamp(30px,3.4vw,38px)/1.05 var(--display);margin:0 0 16px;text-wrap:balance}
 .new .key-grid{margin-top:0}
 .new .card p{color:var(--dim);margin:0}
+.fix{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:start;margin:0 0 clamp(64px,9vw,112px);padding:clamp(24px,4vw,40px);border-color:rgba(255,45,70,.45);background:linear-gradient(135deg,rgba(255,45,70,.16),rgba(242,106,18,.05) 60%),var(--panel)}
+.fix h3{font:400 clamp(30px,3.4vw,38px)/1.05 var(--display);margin:0 0 14px;text-wrap:balance}
+.new .fix p{font-size:17px}
+.fix .ticks{margin:0}
+@media(max-width:899px){.fix{grid-template-columns:minmax(0,1fr)}}
 
 /* remote keys */
 .keys{background:var(--band)}
@@ -191,16 +196,16 @@ section{padding:clamp(56px,8vw,96px) 0}
   <div class="wrap hero-grid">
     <div>
       <h1>Outlaw TV</h1>
-      <p class="lead">The free IPTV player for Fire TV that looks and works like cable: live channels, a full TV guide, Multiview, recording, pause and rewind, movies and shows. Sign in with the Xtream Codes login or M3U link from the IPTV service you already have.</p>
+      <p class="lead">The free IPTV player for Fire TV that looks and works like cable: live channels, a full TV guide, a profile for everyone at home, Multiview, recording, pause and rewind, movies and shows. Sign in with the Xtream Codes login or M3U link from the IPTV service you already have.</p>
       <div class="cta">
         <a class="btn primary" href="downloads/OutlawTV.apk" data-dl>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Download APK</a>
         <a class="btn" href="#install">Install on Fire TV</a>
       </div>
-      <p class="meta">Version 1.2.0 · Free · Fire OS 6 or newer</p>
+      <p class="meta">Version 1.3.0 · Free · Fire OS 6 or newer</p>
     </div>
     <figure class="tv">
-      <div class="screen"><img src="assets/screens/guide.webp" width="1600" height="900" fetchpriority="high" alt="The Outlaw TV guide: a live preview of Outlaw News 24 above a grid of channels and what's on each one this afternoon"></div>
+      <div class="screen"><img src="assets/screens/guide.webp" width="1600" height="900" fetchpriority="high" alt="The Outlaw TV guide: a live preview of Outlaw News 24 above a grid of channels and what's on each one tonight"></div>
       <div class="stand" aria-hidden="true"></div>
       <svg class="remote" viewBox="0 0 100 360" aria-hidden="true">
         <defs><linearGradient id="rb" x1="0" x2="1"><stop offset="0" stop-color="#262e43"/><stop offset=".55" stop-color="#161b29"/><stop offset="1" stop-color="#0c1019"/></linearGradient></defs>
@@ -219,7 +224,7 @@ section{padding:clamp(56px,8vw,96px) 0}
   <div class="wrap free-grid">
     <div>
       <h2 id="free-title">Every feature is free from the first launch</h2>
-      <p>No 7-day trial, no premium version and no subscription. Live TV, the guide, Multiview, recording, pause and rewind, replay, movies, shows, all four looks and parental controls work on day one. You bring the IPTV service; Outlaw TV does the rest.</p>
+      <p>No 7-day trial, no premium version and no subscription. Live TV, the guide, profiles, Multiview, recording, pause and rewind, replay, movies, shows, all four looks and parental controls work on day one. You bring the IPTV service; Outlaw TV does the rest.</p>
     </div>
     <dl class="figs">
       <div><dt>$0</dt><dd>for the app and every feature</dd></div>
@@ -231,9 +236,83 @@ section{padding:clamp(56px,8vw,96px) 0}
 
 <section class="new" id="new" aria-labelledby="new-title">
   <div class="wrap">
-    <p class="kicker">New in 1.2.0</p>
-    <h2 id="new-title">More TV at once, in a look that's yours</h2>
-    <p class="intro">Multiview, a Favorites tab with bookmarks, four looks, picks for you and sounds for everything. It's free like the rest. Install it over 1.1.0 and your playlists, recordings and watch history stay.</p>
+    <p class="kicker">New in 1.3.0</p>
+    <h2 id="new-title">Channels that keep playing, and a profile for everyone</h2>
+    <p class="intro">Outlaw TV 1.3.0 fixes channels that got stuck on one picture, adds profiles, and makes Search and the TV guide smarter. It's free like the rest. Install it over the version you have, and your playlists, recordings, favorites and watch history stay.</p>
+    <div class="card fix">
+      <div>
+        <h3>No more channels stuck on one picture</h3>
+        <p>When a provider restarts a channel's feed, or a 24/7 channel loops back to the start, the picture could freeze on one frame. Outlaw TV now spots those jumps and plays straight through them.</p>
+      </div>
+      <ul class="ticks">
+        <li>While you watch live TV, Outlaw TV checks every second that the picture is still moving</li>
+        <li>If it stops for a few seconds, or a channel won't finish loading, the channel starts again by itself</li>
+        <li>Each try is a different fix, like switching the channel between its TS and HLS streams when it has both</li>
+        <li>If a channel's stream still won't play, a message says so instead of leaving a frozen picture</li>
+      </ul>
+    </div>
+    <article class="feature">
+      <figure class="shot"><img src="assets/screens/profiles.webp" width="1280" height="720" loading="lazy" alt="Who's watching?: profiles for Jordan, Sam and Riley, with Riley's locked by a PIN, and a tile to add a profile"></figure>
+      <div class="copy">
+        <h3>Who's watching? A profile for everyone</h3>
+        <p>Everyone at home gets their own favorites, bookmarks, watch history, picks, look and last channel. A profile is just a name: no email, no password, and nothing leaves your Fire TV.</p>
+        <ul class="ticks">
+          <li>Up to 8 profiles, each with its own color</li>
+          <li>A 4-digit PIN is optional, for a profile you'd like to keep to yourself</li>
+          <li>Switch with the circle at the top right of the screen, or in <span class="path">Settings › Profiles</span></li>
+          <li>Playlists, recordings and parental controls are shared by everyone</li>
+          <li>Updating? Everything you saved before 1.3.0 becomes your first profile's</li>
+        </ul>
+      </div>
+    </article>
+    <article class="feature">
+      <figure class="shot"><img src="assets/screens/search-close.webp" width="1280" height="720" loading="lazy" alt="Search for frontir, spelled wrong: no exact matches, with close matches for two Frontier channels and the movie Neon Frontier"></figure>
+      <div class="copy">
+        <h3>Search that knows what you meant</h3>
+        <p>Spell a name wrong and Search still finds it, marked as a close match. It looks through channels, what's on TV, movies and shows while you type.</p>
+        <ul class="ticks">
+          <li>Find a channel by its name or its number</li>
+          <li>Find shows by actor or genre, and movies by year, like 2019</li>
+          <li>Narrow it down to Channels, On TV, Movies or Shows</li>
+          <li>Record a show from the results, or ask to be reminded</li>
+        </ul>
+      </div>
+    </article>
+    <article class="feature">
+      <figure class="shot"><img src="assets/screens/guide-categories.webp" width="1280" height="720" loading="lazy" alt="The TV guide's categories: Favorites, All Channels, Sports on now, News on now, Music on now and the provider's own categories, with a key to the guide's colors"></figure>
+      <div class="copy">
+        <h3>A TV guide that finds the game</h3>
+        <p>Press Left in the guide for categories like Sports on now, News on now and Music on now: just the channels showing that right now. Shows are colored by type, so sports, movies, news, kids, music and documentaries stand out.</p>
+        <ul class="ticks">
+          <li>Jump to tonight, tomorrow or later in the week</li>
+          <li>Fast forward and Rewind move the guide 2 hours at a time</li>
+          <li>On remotes with number keys, type a channel number to move the guide there</li>
+          <li>Hold OK on a show that starts later and choose Remind me</li>
+        </ul>
+      </div>
+    </article>
+    <div class="key-grid">
+      <div class="card">
+        <h3>Reminders that pop up</h3>
+        <p>Set a reminder from the guide or Search. When the show starts, Outlaw TV chimes and a pop-up offers to switch to it, wherever you are in the app.</p>
+      </div>
+      <div class="card">
+        <h3>Top Picks, by name</h3>
+        <p>Home's picks are for whoever is watching: Top Picks for Jordan, Top Picks for Sam. Each person's picks come from what they watch, worked out on your Fire TV.</p>
+      </div>
+      <div class="card">
+        <h3>A PIN only if you want one</h3>
+        <p>A profile with a PIN asks for it before it opens; the others open with a press. Forgot a profile's PIN? The parental controls PIN opens any profile.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="new alt" id="v12" aria-labelledby="v12-title">
+  <div class="wrap">
+    <p class="kicker">Added in 1.2.0</p>
+    <h2 id="v12-title">More TV at once, in a look that's yours</h2>
+    <p class="intro">Multiview, a Favorites tab with bookmarks, four looks, picks for you and sounds for everything.</p>
     <article class="feature">
       <figure class="shot"><img src="assets/screens/multiview.webp" width="1280" height="720" loading="lazy" alt="Multiview: one big live channel and two smaller ones on the same screen, with a tile to add another"></figure>
       <div class="copy">
@@ -292,7 +371,7 @@ section{padding:clamp(56px,8vw,96px) 0}
   </div>
 </section>
 
-<section class="new alt" id="dvr" aria-labelledby="dvr-title">
+<section class="new" id="dvr" aria-labelledby="dvr-title">
   <div class="wrap">
     <p class="kicker">Added in 1.1.0</p>
     <h2 id="dvr-title">Record it. Pause it. Rewind it.</h2>
@@ -387,7 +466,7 @@ section{padding:clamp(56px,8vw,96px) 0}
         <ul class="ticks">
           <li>Audio tracks, subtitles and picture size (Fit, Stretch or Zoom)</li>
           <li>Plays AC3, E-AC3, DTS and more in software when the Fire TV can't</li>
-          <li>Reconnects by itself when a live stream drops</li>
+          <li>Starts a frozen or dropped live channel again by itself</li>
           <li>Pick a fast start or a steadier buffer</li>
         </ul>
       </div>
@@ -426,10 +505,10 @@ section{padding:clamp(56px,8vw,96px) 0}
         <h3>In the TV guide</h3>
         <dl>
           <div><dt><span class="k">OK</span></dt><dd>Watch the channel, or see a show's details</dd></div>
-          <div><dt><span class="k">Left</span></dt><dd>Categories, from the first column</dd></div>
-          <div><dt><span class="k">Rewind</span></dt><dd>Earlier shows</dd></div>
+          <div><dt><span class="k">Left</span></dt><dd>Back to now, then the categories</dd></div>
+          <div><dt><span class="k">Rewind</span><span class="k">Fast fwd</span></dt><dd>2 hours earlier or later</dd></div>
           <div><dt><span class="k">Play</span></dt><dd>Back to now</dd></div>
-          <div><dt><span class="k">Hold OK</span></dt><dd>Options for the channel, including Record this show and Watch in Multiview</dd></div>
+          <div><dt><span class="k">Hold OK</span><span class="k">Menu</span></dt><dd>Options: Remind me, Jump to a day and time, Record this show, Watch in Multiview</dd></div>
         </dl>
       </div>
     </div>
@@ -440,7 +519,9 @@ section{padding:clamp(56px,8vw,96px) 0}
   <div class="wrap">
     <h2 id="screens-title">Look around</h2>
     <div class="car" id="car" tabindex="0" aria-label="Screens from Outlaw TV. Use the arrow keys to move.">
-      <figure class="slide"><img src="assets/screens/home.webp" width="1280" height="720" loading="lazy" alt="Home screen"><figcaption>Home: the channel you were watching, what's on now and next, and new movies.</figcaption></figure>
+      <figure class="slide"><img src="assets/screens/home.webp" width="1280" height="720" loading="lazy" alt="Home screen"><figcaption>Home: the channel you were watching, what's on now and next, and top picks for whoever is watching.</figcaption></figure>
+      <figure class="slide"><img src="assets/screens/reminder.webp" width="1280" height="720" loading="lazy" alt="A reminder pop-up over the TV guide: Big Game Night is about to start, with Watch and Not now"><figcaption>A reminder pops up when your show starts, with a button to watch it.</figcaption></figure>
+      <figure class="slide"><img src="assets/screens/profile-pin.webp" width="1280" height="720" loading="lazy" alt="A number pad asking for the PIN of a locked profile"><figcaption>A profile with a PIN asks for it before it opens.</figcaption></figure>
       <figure class="slide"><img src="assets/screens/look-streaming.webp" width="1280" height="720" loading="lazy" alt="Home in the Streaming look"><figcaption>The Streaming look: a featured banner up top, then your channels and picks for you.</figcaption></figure>
       <figure class="slide"><img src="assets/screens/look-neon.webp" width="1280" height="720" loading="lazy" alt="Home in the Neon Nights look"><figcaption>The Neon Nights look, in pink and cyan.</figcaption></figure>
       <figure class="slide"><img src="assets/screens/look-cable-guide.webp" width="1280" height="720" loading="lazy" alt="The TV guide in the Classic Cable look"><figcaption>The TV guide in the Classic Cable look.</figcaption></figure>
@@ -451,7 +532,7 @@ section{padding:clamp(56px,8vw,96px) 0}
       <figure class="slide"><img src="assets/screens/movie-player.webp" width="1280" height="720" loading="lazy" alt="Movie player controls"><figcaption>The movie player: time left, skip and pause.</figcaption></figure>
       <figure class="slide"><img src="assets/screens/search.webp" width="1280" height="720" loading="lazy" alt="Search results"><figcaption>One search for channels, movies, shows and what's on TV, with the words in any order.</figcaption></figure>
       <figure class="slide"><img src="assets/screens/sign-in.webp" width="1280" height="720" loading="lazy" alt="Welcome screen with sign-in choices"><figcaption>First launch: choose Xtream Codes or an M3U playlist.</figcaption></figure>
-      <figure class="slide"><img src="assets/screens/settings.webp" width="1280" height="720" loading="lazy" alt="Settings"><figcaption>Settings for playlists, the guide, the player, pause and rewind, and parental controls.</figcaption></figure>
+      <figure class="slide"><img src="assets/screens/settings.webp" width="1280" height="720" loading="lazy" alt="Settings"><figcaption>Settings for playlists, profiles, the guide, the player, pause and rewind, and parental controls.</figcaption></figure>
       <figure class="slide"><img src="assets/screens/look-settings.webp" width="1280" height="720" loading="lazy" alt="Look and Sound settings"><figcaption>Look &amp; Sound: pick a look, an accent color and how loud the sounds are.</figcaption></figure>
     </div>
     <div class="car-foot">
@@ -491,7 +572,7 @@ section{padding:clamp(56px,8vw,96px) 0}
       </li>
       <li>
         <h3>Sign in</h3>
-        <p>Choose Xtream Codes or M3U Playlist and enter the details from your IPTV provider. Channels, movies and shows load first, and the guide fills in right after.</p>
+        <p>Choose Xtream Codes or M3U Playlist and enter the details from your IPTV provider. Channels, movies and shows load first, and the guide fills in right after. Then type your name for your profile, or choose Not now.</p>
       </li>
     </ol>
   </div>
@@ -502,16 +583,16 @@ section{padding:clamp(56px,8vw,96px) 0}
     <div class="card dl-card">
       <div class="dl-head">
         <img src="assets/icon-192.png" width="84" height="84" alt="">
-        <div><h2 id="download-title">Outlaw TV 1.2.0</h2><p>For Fire TV and Fire TV Stick with Fire OS 6 or newer.</p></div>
+        <div><h2 id="download-title">Outlaw TV 1.3.0</h2><p>For Fire TV and Fire TV Stick with Fire OS 6 or newer.</p></div>
       </div>
       <a class="btn primary" href="downloads/OutlawTV.apk" data-dl>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Download APK</a>
       <dl class="specs">
         <div><dt>File</dt><dd>OutlawTV.apk, 6.9 MB</dd></div>
         <div><dt>Released</dt><dd>December 2026</dd></div>
-        <div><dt>What's new</dt><dd>Multiview, a Favorites tab with bookmarks, four looks, picks for you and sounds</dd></div>
+        <div><dt>What's new</dt><dd>Channels that don't get stuck on one picture, profiles, a search that forgives typos and a better TV guide</dd></div>
         <div><dt>Price</dt><dd>Free, with every feature</dd></div>
-        <div><dt>File SHA&#8209;256</dt><dd><code>7e029b644386f2187a432c8ef28665d28f05e8d625357b239c94ce9626aea3c9</code></dd></div>
+        <div><dt>File SHA&#8209;256</dt><dd><code>1a19cca1433c6f6ce5357d2ed1897c0a2b79809e15fd6236e49cc5711338bf16</code></dd></div>
         <div><dt>Signing certificate SHA&#8209;256</dt><dd><code>A0:6D:81:33:32:A4:C2:18:29:9D:93:68:DA:85:E9:8C:26:3E:A3:12:18:D3:F5:59:1D:CD:27:77:E8:29:E8:DF</code></dd></div>
       </dl>
     </div>
@@ -535,7 +616,9 @@ section{padding:clamp(56px,8vw,96px) 0}
       <details><summary>Does Outlaw TV come with channels?</summary><p>No. Outlaw TV is a player, like a cable box without the cable. You sign in with an IPTV service you already have, and Outlaw TV shows its channels, guide, movies and shows.</p></details>
       <details><summary>Where do I find my Xtream Codes login or M3U link?</summary><p>Your IPTV provider gives you these, usually in the welcome email or on your account page. An Xtream Codes login is a server address, a username and a password. An M3U link is one long address that starts with http:// or https://. If you only have the long link, paste it into the Server box on the Xtream Codes screen and Outlaw TV fills in the rest.</p></details>
       <details><summary>The TV guide is empty. What do I do?</summary><p>With an Xtream Codes login the guide loads by itself a moment after you sign in. With an M3U link, add your provider's guide link (XMLTV) in <span class="path">Settings › TV Guide</span>. If shows appear at the wrong time, use Guide time shift on the same screen.</p></details>
-      <details><summary>A channel won't play or keeps stopping.</summary><p>Hold OK and choose Reload stream. If that doesn't help, open <span class="path">Settings › Player</span> and try the HLS live stream format or the Stable buffer. If the channel still won't play, it may be down at your provider.</p></details>
+      <details><summary>A channel won't play or keeps stopping.</summary><p>Outlaw TV starts a frozen or stuck channel again by itself, so give it a few seconds. If it still won't play, hold OK and choose Reload stream, or open <span class="path">Settings › Player</span> and try the HLS live stream format or the Stable buffer. If Outlaw TV says the channel keeps freezing, its stream is having trouble at your provider: try again in a moment, or watch another channel.</p></details>
+      <details><summary>How do profiles work?</summary><p>A profile is just a name, with an optional 4-digit PIN: no email, no password, and nothing leaves your Fire TV. Each profile keeps its own favorites, bookmarks, watch history, picks, look and last channel; playlists, recordings and parental controls are shared. When more than one person has a profile, or a profile has a PIN, Outlaw TV asks who's watching when it opens. Add, rename, recolor or delete profiles in <span class="path">Settings › Profiles</span>.</p></details>
+      <details><summary>I forgot a profile's PIN.</summary><p>If parental controls have a PIN, type that instead: it opens any profile. Without one, the profile stays locked. Clearing Outlaw TV's data in <span class="path">Fire TV Settings › Applications</span> resets everything, including your playlists and every profile, so if you lock profiles, set a parental controls PIN too.</p></details>
       <details><summary>Can I add more than one playlist?</summary><p>Yes. Open <span class="path">Settings › Playlists › Add a playlist</span>, or press the playlist button at the top of the screen. The same button switches between your playlists.</p></details>
       <details><summary>How much space do recordings take?</summary><p>About 2 to 4 GB for each hour of HD TV, depending on your provider. Fire TV devices have little storage, so that may be only a few hours. The DVR tab shows the space used and free; delete recordings you've watched to make room. Outlaw TV stops a recording before your Fire TV runs out of space.</p></details>
       <details><summary>My recording stopped when I changed the channel.</summary><p>Many IPTV providers allow only one stream at a time, so watching a different channel can cut the recording off. Until it's done, watch the channel being recorded or something you already recorded. With Pause &amp; rewind live TV on, watching the same channel uses the same connection as the recording.</p></details>
@@ -545,7 +628,7 @@ section{padding:clamp(56px,8vw,96px) 0}
       <details><summary>Where do my recommendations come from?</summary><p>From what you watch, favorite and bookmark in Outlaw TV on this Fire TV. They're worked out on the device; nothing about what you watch is sent anywhere.</p></details>
       <details><summary>Can I keep adult content off the screen?</summary><p>Yes. <span class="path">Settings › Parental Controls</span> hides adult categories, channels, movies and shows everywhere, including Search, and a 4-digit PIN locks those settings.</p></details>
       <details><summary>Which Fire TV devices does it work on?</summary><p>Any Fire TV with Fire OS 6 or newer. To check yours, open <span class="path">Settings › My Fire TV › About</span>. Fire TV models that run Vega OS instead of Fire OS can't install Android apps, so Outlaw TV doesn't run on them.</p></details>
-      <details><summary>How do I update?</summary><p>Download the new version from this page and install it over the old one, the same way as the first time. Your playlists, favorites and watch history stay.</p></details>
+      <details><summary>How do I update?</summary><p>Download the new version from this page and install it over the old one, the same way as the first time. Your playlists, recordings, favorites and watch history stay. When you first open 1.3.0, what you saved becomes your profile's, and Outlaw TV asks for your name once; you can choose Not now.</p></details>
     </div>
   </div>
 </section>
